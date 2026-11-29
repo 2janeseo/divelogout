@@ -533,7 +533,7 @@ main{position:relative;z-index:2}
 .logs:has(.feature){grid-template-columns:minmax(0,1fr)}
 .log{position:relative;text-align:left;display:flex;flex-direction:column;border-radius:4px;overflow:hidden;background:rgba(12,15,44,.55);border:1px solid var(--line);color:inherit;cursor:pointer;transition:border-color .6s, box-shadow .6s;padding:0;font:inherit}
 .log:hover{border-color:rgba(233,234,246,.4);box-shadow:0 0 80px rgba(120,140,255,.14)}
-.log .img{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--deep)}
+.log .img{position:relative;aspect-ratio:1280/737;overflow:hidden;background:var(--deep)}
 .log .img img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.1,1), filter 1.6s}
 .log .img img{filter:saturate(.85) brightness(.92)}
 .log:hover .img img,.log:focus-visible .img img{transform:scale(1.06);filter:saturate(1) brightness(1)}
@@ -541,7 +541,7 @@ main{position:relative;z-index:2}
 .log .no{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.32em;color:var(--mist)}
 .log h3{font-family:var(--f-display);font-weight:200;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(30px,3vw,44px);margin:0;line-height:1}
 .log .sub{font-family:var(--f-body);color:var(--mist);margin-top:-4px}
-@media(min-width:960px){.log.feature{display:grid;grid-template-columns:1.45fr 1fr}.log.feature .img{aspect-ratio:auto;min-height:100%}.log.feature .body{align-content:center;padding:40px}}
+@media(min-width:960px){.log.feature{display:grid;grid-template-columns:1.45fr 1fr}.log.feature .img{aspect-ratio:1280/737;align-self:center}.log.feature .body{align-content:center;padding:40px}}
 .meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;border-top:1px solid var(--line);padding-top:18px;margin:0}
 .meta div{display:flex;flex-direction:column;gap:4px;min-width:0}
 .meta dt{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.26em;color:var(--dim);text-transform:uppercase;display:flex;align-items:center;gap:6px}
@@ -552,7 +552,7 @@ main{position:relative;z-index:2}
 /* modal */
 .modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(3,4,14,.78);backdrop-filter:blur(10px)}
 .sheet{width:min(720px,100%);max-height:90vh;overflow:auto;border-radius:4px;background:var(--night);border:1px solid var(--line)}
-.sheet .img{aspect-ratio:16/9;background:var(--deep);position:relative}
+.sheet .img{aspect-ratio:1280/737;background:var(--deep);position:relative}
 .sheet .img img{width:100%;height:100%;object-fit:cover}
 .sheet .in{padding:30px;display:grid;gap:18px}
 .sheet h3{font-family:var(--f-display);font-weight:200;text-transform:uppercase;letter-spacing:-.02em}
@@ -593,7 +593,7 @@ main{position:relative;z-index:2}
 @keyframes swdrift{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-8px)}}
 @keyframes swhover{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @keyframes swglide{0%,100%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(18vw,26px) rotate(3deg)}}
-.hot:hover,.hot:focus-visible{animation-play-state:paused;z-index:5}
+.hot:hover,.hot:focus-visible{animation-play-state:paused}
 .banner-strip{position:absolute;inset:0 0 auto 0;height:42%;background-size:cover;background-position:center;opacity:.06;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent);filter:saturate(.4) hue-rotate(20deg)}
 .hot{position:absolute;background:none;border:0;padding:6px;cursor:pointer;color:inherit;filter:drop-shadow(0 0 14px rgba(174,184,255,.22))}
 .hot svg{display:block;transition:filter .5s, transform .6s}
@@ -1851,7 +1851,7 @@ const SPOTS = [
         <div class="wrap gutter">
           <div class="sec-head">
             <div><p class="eyebrow">−22 m · Explore</p><h2 id="s5h">EXPLORE</h2></div>
-            <p>제주 바다에서 만날 수 있는 친구들이에요. 손을 올리면 이름과 이야기가 보이고, 빛나는 산호와 해초를 누르면 그 장소를 소개해요.</p>
+            <p>제주 바다에서 만날 수 있는 친구들이에요. 클릭하면 이름과 설명이 떠요.</p>
           </div>
         </div>
         <div class="reef" onClick=${e=>{ if(e.target===e.currentTarget) setSpot(null); }}>
